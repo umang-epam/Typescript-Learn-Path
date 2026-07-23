@@ -1,0 +1,19 @@
+{
+  "name": "typescript-learn-path",
+  "version": "1.0.0",
+  "description": "Workspace for multiple small TypeScript task files",
+  "scripts": {
+    "task": "tsx",
+    "check": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}
